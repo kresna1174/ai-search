@@ -1,0 +1,7 @@
+.env
+dev.db
+report.md
+__pycache__/
+*.pyc
+.venv/
+alembic/versions/
